@@ -1,10 +1,11 @@
-> Ensure you have deployed all dependencies to Azure and all environment variables are set.  if you have not done so yet follow [[]] instructions.
+> Ensure you have deployed all dependencies to Azure and all environment variables are set.  if you have not done so yet follow the instructions at [[Deploy dependencies and start the cloud services]].
 
 ## Simple setup
 
 1. Open a command prompt in e.g. ``c:\opctwin`` or ``~/opctwin`` folder, then ``git clone https://github.com/Azure/azure-iiot-opc-twin-module``
-2. ``cd cli`` and run ``dotnet run –C %PCS_IOTHUB_CONNSTRING% --add demo twin`` or ``dotnet run –C $PCS_IOTHUB_CONNSTRING --add demo twin``.  Copy the resulting connection string for the next step.
-3. ´cd ..´ and run ``docker build -t edge . `` and ``docker run -e EdgeHubConnectionString=<previously retrieved connection string> -it edge`` to start the edge module
+2. Open the .env file and copy the value as <iothubowner-connectionstring> for the ``PCS_IOTHUB_CONNSTRING`` key for the next step.
+3. ``cd cli`` and run ``dotnet run –C <iothubowner-connectionstring> --add demo twin``.  Copy the resulting connection string for the next step.
+4. ´cd ..´ and run ``docker build -t edge . `` and ``docker run -e EdgeHubConnectionString=<previously created connection string> -it edge`` to start the edge module.
 
 ## Production setup
 
