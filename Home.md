@@ -22,7 +22,7 @@ Choose one of these development options:
 * Write a node value
 * Call a method
 
-## 3. Learn
+## 3. Learn more
 
 * [[OPC UA JSON Encoding]]
 * [[Authentication and Authorization]]
