@@ -1,4 +1,4 @@
-You need the following software installed to deploy and run OPC Twin locally: 
+You need the following tools installed to deploy and run OPC Twin locally: 
 
 - Docker 
   - on [Linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [Mac](https://docs.docker.com/docker-for-mac/install/), or on [Windows](https://docs.docker.com/docker-for-windows/install/)
