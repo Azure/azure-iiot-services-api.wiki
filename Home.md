@@ -12,8 +12,8 @@ Choose one of these development options:
   - [[Deploy and run everything in Azure]]
 
 ## 2. Try 
-  - [[Register the server manually]]
-  - [[Discover all running servers]]
+  - [[Register the demo OPC UA server manually]]
+  - [[Discover all OPC UA servers running in the Edge network]]
   - [[Browse a server's address space]]
   - Read node values
   - Write a node value
