@@ -1,0 +1,26 @@
+# OPC Twin Wiki
+
+## 1. Setup
+
+Choose one of these development options:
+
+  - Run everything locally on your development machine.  For that you have to:
+    1. [[Install dependencies]]
+    1. [[Start the edge module]] and [[Start a demo OPC server]]
+    1. [[Start the cloud services]]
+
+  - [[Deploy and run everything in Azure]]
+
+## 2. Try 
+  - [[Register the server manually]]
+  - [[Discover all running servers]]
+  - [[Browse a server's address space]]
+  - Read node values
+  - Write a node value
+  - Call a method
+
+## 3. Learn
+  - ...
+
+## 4. Use
+  - ...
