@@ -16,9 +16,9 @@ Choose one of these development options:
 * [[Register the demo OPC UA server manually]]
 * [[Discover all OPC UA servers running in the Edge network]]
 * [[Browse a server's address space]]
-* Read node values
-* Write a node value
-* Call a method
+* [[Read node values]]
+* [[Write a node value]]
+* [[Call a method]]
 
 ## 3. Learn more
 
