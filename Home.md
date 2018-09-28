@@ -1,5 +1,7 @@
 # OPC Twin Wiki
 
+> This wiki is a shared resource for Azure OPC Twin.  Feel free to add new links of topics that you would want covered, fix, or update the existing pages with additional information.
+
 ## 1. Setup
 
 Choose one of these development options:
