@@ -5,9 +5,9 @@
 Choose one of these development options:
 
   - Run everything locally on your development machine.  For that you have to:
-    1. [[Install dependencies]]
+    1. [[Install tools]]
+    1. [[Deploy dependencies and start the cloud services]]
     1. [[Start the edge module]] and [[Start a demo OPC server]]
-    1. [[Start the cloud services]]
 
   - [[Deploy and run everything in Azure]]
 
